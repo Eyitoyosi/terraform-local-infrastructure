@@ -1,0 +1,14 @@
+
+.terraform/
+.terraform.lock.hcl
+
+
+*.tfstate
+*.tfstate.*
+
+
+config/
+secrets/
+reports/
+*.tfvars
+*.tfvars.json
